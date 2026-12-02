@@ -15,6 +15,7 @@ Use them with Claude Code, Codex, or another agent that supports `SKILL.md` skil
 | [grill-me](skills/grill-me/SKILL.md) | "grill me" | Stress-tests an idea through rounds of independent questions and recommended answers. |
 | [prettyfier](skills/prettyfier/SKILL.md) | "prettyfier" | Reviews or improves code readability while preserving behavior. |
 | [test-audit](skills/test-audit/SKILL.md) | "audit these tests" | Keeps tests meaningful and proportional to risk, with evidence before cleanup. |
+| [self-check](skills/self-check/SKILL.md) | "/self-check" | Checks a change for unneeded complexity, readability, and coding rules; `do` runs it before verifying. |
 | [reference-harvester](skills/reference-harvester/SKILL.md) | "harvest references" | Curates visually inspected images and video frames with source records. |
 | [conclave](skills/conclave/SKILL.md) | "conclave" | Gets independent assessments from multiple model vendors and checks findings against evidence. |
 
@@ -35,7 +36,7 @@ For other agents, copy the selected folders into their supported skills director
 
 - `scan` benefits from repository history and access to review discussions. On
   GitHub, use an authenticated GitHub CLI or connector.
-- `do` uses `scan`, `grill-me`, and `test-audit` when applicable, and needs
+- `do` uses `scan`, `grill-me`, `self-check`, and `test-audit` when applicable, and needs
   delegation tools to launch independent read-only reviewers across model
   providers.
 - `review-pr` uses `scan` and needs delegation tools with access to the selected

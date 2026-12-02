@@ -51,9 +51,8 @@ Add guards only for inputs the contract or real data can produce, with evidence.
 Add no hardening, locking, retries, or infrastructure the request does not ask
 for unless correctness requires it.
 
-Before verifying, read the full diff against the user's and project's written
-rules. Strip stray comments, single-use helpers, confusing names, and
-unnecessary nesting.
+Before verifying, run `self-check` on the full diff and apply its findings.
+Keep an `extra` only with a reason, and list it under Extras in the report.
 
 ## 4. Verify
 
