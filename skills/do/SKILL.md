@@ -68,15 +68,20 @@ behavior following `test-audit`. Name anything that could not run and why.
 Unless the user names others, spawn two independent read-only reviewers from
 different model vendors using the host's delegation tools and routing guidance.
 Give each the brief, the diff, the verification results, and the rule that
-explicit requirements outrank local patterns. Ask each for findings tagged:
+explicit requirements outrank local patterns. Ask each to tag every finding
+with exactly one of:
 
 - **spec:** misses, violates, or drifts from a Requirement or Preserve item.
-- **bug:** fails on input that can realistically occur; state that input.
+- **bug:** fails on input this system can produce today; name that input and
+  the evidence it occurs, such as real data, an existing caller, or a written
+  contract.
 - **preference:** breaks the user's or project's written rules.
-- **speculative:** anything else.
+- **speculative:** anything else, including races, hypothetical configurations,
+  and future data without that evidence.
 
-Check every finding yourself. Apply `spec`, `bug`, and `preference` findings.
-List `speculative` ones in one line as not applied. Ask the same reviewers to
+Check every finding yourself. Apply `spec` and `preference` findings, and `bug`
+findings whose evidence you confirm; treat the rest as `speculative`. List
+`speculative` ones in one line as not applied. Ask the same reviewers to
 recheck only when a fix changed behavior. Reviewers never edit.
 
 ## 6. Report
