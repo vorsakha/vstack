@@ -36,7 +36,8 @@ For other agents, copy the selected folders into their supported skills director
 
 - `scan` benefits from repository history and access to review discussions. On
   GitHub, use an authenticated GitHub CLI or connector.
-- `do` uses `scan`, `grill-me`, `self-check`, and `test-audit` when applicable, and needs
+- `do` uses `scan`, `self-check`, and `test-audit` when applicable, suggests
+  `/grill-me` for unsettled designs, and needs
   delegation tools to launch independent read-only reviewers across model
   providers.
 - `review-pr` uses `scan` and needs delegation tools with access to the selected

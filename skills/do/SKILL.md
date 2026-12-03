@@ -10,6 +10,9 @@ Take a request from spec or idea to a verified, reviewed change the user can
 ship without steering. Explicit requirements outrank existing patterns, which
 outrank generic conventions.
 
+When a skill this workflow tells you to run is unavailable, stop and tell the
+user instead of substituting your own version of it.
+
 ## 1. Brief
 
 Gather the spec and codebase context before coding:
@@ -19,8 +22,8 @@ Gather the spec and codebase context before coding:
 - **Codebase context:** use `scan` when the area is unfamiliar to learn
   structure, callers, history, and expected checks.
 - **When starting from an idea or prompt:** ground scope in the codebase. If
-  the design itself is unsettled, run `grill-me` first or settle open decisions
-  in step 2.
+  the design itself is unsettled, suggest that the user run `/grill-me` first,
+  or settle open decisions in step 2.
 
 Write a short brief (for example `<slug>/brief.md` in scratch or thread storage
 when available):

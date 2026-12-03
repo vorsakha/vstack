@@ -1,7 +1,6 @@
 ---
 name: self-check
 description: Use when checking a code change for unneeded complexity, readability, or the user's coding rules.
-disable-model-invocation: true
 ---
 
 # Self-check
