@@ -46,15 +46,22 @@ quality.
 Accept when every participating reviewer meets the user's requested score target,
 or 9/10 by default, and no substantive findings remain. Apply per-category targets
 when requested. Do not pursue a higher target unless requested or let a high
-score override an unresolved issue.
+score override an unresolved issue. A score below target that rests only on
+speculative findings does not block acceptance; list those as not applied and
+report the score instead of changing code to raise it.
 
 Inspect every response. Check findings yourself, combine duplicates, and preserve
 disagreements. Prefer evidence over votes or scores. Reject scope expansion and
 unsupported suggestions with a reason. Tag each finding as a requirement
 violation, a bug on input that can realistically occur, a breach of the user's
 or project's written rules, or speculative. Only the first three are
-substantive; list speculative ones as not applied. A missing response is
-incomplete review.
+substantive; list speculative ones as not applied. Tag a finding as a bug only
+when you can name the code, stored data, or external client that produces the
+failing input today; a reproduction from constructed input does not show that.
+Before editing, list each finding you will apply with its tag, and leave out
+every finding that you or a reviewer tagged speculative, optional, polish, or a
+nit, even when the fix is small or a reviewer's approval seems to depend on it.
+A missing response is incomplete review.
 
 For authorized implementation, make the smallest justified fixes, verify them,
 then ask the same reviewers to recheck changed behavior and unresolved findings.
