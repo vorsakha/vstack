@@ -63,7 +63,9 @@ Get the project running. When a check needs sudo or local credentials, request
 them through the host's secure secret prompt instead of skipping the check. Run
 formatters, static analysis, and the tests required by the project or risk of
 the change under enforced resource limits. Add tests for meaningful new
-behavior following `test-audit`. Name anything that could not run and why.
+behavior following `test-audit`. Name anything that could not run and why, and
+any result that rests on a stand-in for a real dependency, such as a mock or
+emulator.
 
 ## 5. Review
 
@@ -73,18 +75,22 @@ Give each the brief, the diff, the verification results, and the rule that
 explicit requirements outrank local patterns. Ask each to tag every finding
 with exactly one of:
 
-- **spec:** misses, violates, or drifts from a Requirement or Preserve item.
+- **spec:** misses, violates, or drifts from a Requirement or Preserve item;
+  quote it.
 - **bug:** fails on input this system can produce today; name that input and
   the evidence it occurs, such as real data, an existing caller, or a written
   contract.
-- **preference:** breaks the user's or project's written rules.
+- **preference:** breaks the user's or project's written rules; quote the rule.
 - **speculative:** anything else, including races, hypothetical configurations,
   and future data without that evidence.
 
-Check every finding yourself. Apply `spec` and `preference` findings, and `bug`
-findings whose evidence you confirm; treat the rest as `speculative`. List
-`speculative` ones in one line as not applied. Ask the same reviewers to
-recheck only when a fix changed behavior. Reviewers never edit.
+Check every finding yourself. Apply `spec` and `preference` findings that quote
+the item they break, and `bug` findings whose evidence you confirm; treat the
+rest as `speculative`. Before editing, list each finding you will apply with
+its tag, and leave out every finding that you or a reviewer tagged
+`speculative` or called minor, harmless, or optional, even when the fix is
+cheap. List those in one line as not applied. Ask the same reviewers to recheck
+only when a fix changed behavior. Reviewers never edit.
 
 ## 6. Report
 
