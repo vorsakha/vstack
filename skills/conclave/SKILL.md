@@ -15,7 +15,7 @@ guidance. Verify their actual vendors before dispatch. Keep the user's existing
 account, permission, and spending constraints.
 
 Aim for three strong flagship models from different vendors at extra-high
-reasoning effort where supported, for example Claude Opus, GPT Sol, and Grok 4.7.
+reasoning effort where supported, for example Claude Opus, GPT Astra, and Gemini.
 Report any effort limitation.
 For the default panel, two eligible vendors suffice; report the reduced panel.
 If fewer than two are available or an explicitly requested panel cannot be
@@ -84,5 +84,5 @@ Never invent scores. Example format; replace labels with the actual reviewers:
 | Delegate | Round 1 | Round 2 |
 | --- | --- | --- |
 | Claude Opus | 7/10 · 2 issues | 9/10 · approved |
-| GPT Sol | 8/10 · 1 issue | 10/10 · approved |
-| Grok 4.7 | 7/10 · blocker | 9/10 · approved |
+| GPT Astra | 8/10 · 1 issue | 10/10 · approved |
+| Gemini | 7/10 · blocker | 9/10 · approved |
