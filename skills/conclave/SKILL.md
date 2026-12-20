@@ -14,13 +14,11 @@ available models and supported reasoning effort, following any applicable routin
 guidance. Verify their actual vendors before dispatch. Keep the user's existing
 account, permission, and spending constraints.
 
-Aim for three strong flagship models from different vendors at extra-high
-reasoning effort where supported, for example Claude Opus, GPT Astra, and Gemini.
-Report any effort limitation.
-For the default panel, two eligible vendors suffice; report the reduced panel.
-If fewer than two are available or an explicitly requested panel cannot be
-formed, report the gap. Never simulate panel members in one conversation,
-substitute named members, or use unapproved accounts or paid routes to fill it.
+Default panel: one flagship model per available vendor. Report any effort
+limitation. If fewer than two are available or an explicitly requested panel
+cannot be formed, report the gap. Never simulate panel members in one
+conversation, substitute named members, or use unapproved accounts or paid
+routes to fill it.
 
 A question or review request stays read-only. When implementation is already
 authorized, fix known issues and run relevant checks before presenting the change.
@@ -33,9 +31,11 @@ evidence. Ask for an independent assessment with concrete findings, supporting
 evidence, and uncertainties. Keep first responses independent of one another.
 Delegates remain read-only throughout and must not create further delegates.
 
-For reviews, ask each member for a score out of 10 and a short assessment of
-the work's strengths, weaknesses, and suggested improvements. Count each full
-review pass as one round; a fresh review after fixes starts another round.
+For reviews, ask each member for a score out of 10, a short assessment of the
+work's strengths, weaknesses, and suggested improvements, and whether the win is
+meaningful, the risk of shipping this exact revision, and whether it adds more
+complexity than it is worth. Count each full review pass as one round; a fresh
+review after fixes starts another round.
 
 For UI changes, compare actual before-and-after screenshots and relevant
 reference apps or designs when available. Capture screenshots using available

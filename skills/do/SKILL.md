@@ -65,7 +65,8 @@ formatters, static analysis, and the tests required by the project or risk of
 the change under enforced resource limits. Add tests for meaningful new
 behavior following `test-audit`. Name anything that could not run and why, and
 any result that rests on a stand-in for a real dependency, such as a mock or
-emulator.
+emulator. For changes a user can see, capture before-and-after screenshots of
+the affected flow with browser tools and include them in the report.
 
 ## 5. Review
 
@@ -84,6 +85,11 @@ with exactly one of:
 - **speculative:** anything else, including races, hypothetical configurations,
   and future data without that evidence.
 
+Also ask each for a verdict on three questions: Is the win meaningful? What is
+the risk of shipping this exact diff now? Low risk means you would ship it with
+no fix, extra test, or caveat; green checks alone do not make it low risk. Does
+it add more complexity than it is worth?
+
 Check every finding yourself. Apply `spec` and `preference` findings that quote
 the item they break, and `bug` findings whose evidence you confirm; treat the
 rest as `speculative`. Before editing, list each finding you will apply with
@@ -99,5 +105,6 @@ open a PR unless asked. Keep the report short:
 
 - A table mapping each requirement to files and tests.
 - **Extras:** changes no requirement asks for, each with its reason. Aim for none.
+- Each reviewer's win, risk, and complexity verdict.
 - Decisions made, findings not applied, verification commands with real results,
   and anything still open.

@@ -31,10 +31,12 @@ When history is unavailable, say so briefly and use nearby code conventions.
 ## Review and select
 
 Use the host's delegation tools and routing guidance for one reviewer. Honor the
-requested reviewer, otherwise use GPT Sol. Verify availability and report a
-missing route rather than substituting. Supply the revision, diff scope, intent,
-scan brief, and available checks. Require review only, no writes, fixes, or
-further delegates. Ask for locations, evidence, impact, and the smallest edit.
+requested reviewer, otherwise use the routing guidance's default cross-vendor
+reviewer, or a model from another vendor when none is set. Verify availability
+and report a missing route rather than substituting. Supply the revision, diff
+scope, intent, scan brief, and available checks. Require review only, no
+writes, fixes, or further delegates. Ask for locations, evidence, impact, and
+the smallest edit.
 
 Trace changed code through its callers. Check for regressions and concrete
 simplifications a teammate would ask for: a repeated query, an existing helper

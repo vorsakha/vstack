@@ -41,7 +41,8 @@ For other agents, copy the selected folders into their supported skills director
   delegation tools to launch independent read-only reviewers across model
   providers.
 - `review-pr` uses `scan` and needs delegation tools with access to the selected
-  reviewer model. It defaults to GPT Sol unless you request another reviewer.
+  reviewer model. It defaults to a reviewer from another vendor unless you
+  request one.
 - `grill-me` uses read-only research subagents to look up facts when needed.
 - `conclave` needs an agent environment that can launch independent reviewers
   across model providers, using accounts and routes you have authorized.
