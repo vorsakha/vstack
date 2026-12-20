@@ -33,7 +33,9 @@ when available):
 - **Non-goals:** what is explicitly left out or deferred.
 - **Preserve:** existing behavior that must keep working. Remove behavior only
   when the request says so.
-- **Decisions:** open details you settled, one line each.
+- **Decisions:** open details you settled, one line each, plus anything you,
+  an advisor, or a reviewer added to the request. Name those additions as
+  optional when the user approves the plan; never call them the user's.
 - **Questions:** only those that pass step 2.
 
 ## 2. Ask once, only if needed
