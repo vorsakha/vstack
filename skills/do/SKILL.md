@@ -17,8 +17,21 @@ user instead of substituting your own version of it.
 
 Gather the spec and codebase context before coding:
 
-- **When a ticket, issue, or doc exists:** read it, linked and related items,
-  and relevant PRs or threads. Keep issue trackers read-only.
+- **When a ticket, issue, or doc exists:** finish this reading before planning
+  or opening code. Keep issue trackers read-only.
+  - **Ticket:** description, all comments, attachments, subtasks, and linked
+    docs and PRs. Comments can amend the description.
+  - **Parent and epic:** description and comments, up to the epic.
+  - **Siblings:** the description and status of every ticket under the same
+    parent. Read comments and PRs only for those touching the same behavior,
+    data, or screens.
+  - **Linked tickets:** description and comments, in any project.
+
+  Stop there: do not follow links found in the epic, siblings, or linked
+  tickets unless this ticket depends on them. In Jira, use the `evidence` view
+  to get links, fetch comments separately, and list siblings with
+  `parent = <KEY>`, following pagination. If the ticket, parent, or epic cannot
+  be read, stop and tell the user.
 - **Codebase context:** use `scan` when the area is unfamiliar to learn
   structure, callers, history, and expected checks.
 - **When starting from an idea or prompt:** ground scope in the codebase. If
@@ -28,6 +41,9 @@ Gather the spec and codebase context before coding:
 Write a short brief (for example `<slug>/brief.md` in scratch or thread storage
 when available):
 
+- **Context:** every ticket read, one line each: key, status, and what it
+  changes for this work, or "no impact". Name anything missing or unreadable.
+  Only this ticket sets Requirements; work owned by a sibling is a Non-goal.
 - **Requirements:** numbered. Quote acceptance criteria verbatim when a written
   spec exists; otherwise state concrete, testable outcomes.
 - **Non-goals:** what is explicitly left out or deferred.
